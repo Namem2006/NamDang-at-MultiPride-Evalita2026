@@ -1,0 +1,20 @@
+# Restricted task data
+Training Data/
+Test Set/
+
+# Model outputs and logs
+multipride_model/
+multipride_final_model/
+multipride_partial_model/
+logs/
+
+# Python and Jupyter
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Editors and OS files
+.vscode/
+.DS_Store
+Thumbs.db
